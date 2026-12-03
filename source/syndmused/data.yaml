@@ -684,6 +684,27 @@ syndmused:
                 -
                     05-12-2026
 
+        -
+            path: /syndmused/2026/EP-advendikontsert
+            pealkiri: Advendikontsert (Eesti Panga kammerkoor ja Tallinna Jaani kiriku meeskoor)
+            kuup2evad:
+                -
+                    10-12-2026
+
+        -
+            path: /syndmused/2026/VHK-joulukontsert
+            pealkiri: VHK kogukonnakoori ja VHK mudilaskoori jõulukontsert \"Vaikuse ja valguse vahel\"
+            kuup2evad:
+                -
+                    12-12-2026
+
+        -
+            path: /syndmused/2026/PJK-joulukontsert
+            pealkiri: Õhtul pimedal ja nõnda valgel (Püha Johannese Kooli kogukonnakoor ja Eesti Noorte Segakoor)
+            kuup2evad:
+                -
+                    19-12-2026
+
     2027:
         -
             path: ""
