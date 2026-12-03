@@ -707,11 +707,13 @@ syndmused:
 
     2027:
         -
-            path: ""
-            pealkiri: ""
+            path: /syndmused/2027/laulva-linna-labor
+            pealkiri: Laulva linna labor (Tartu)
             kuup2evad:
                 -
-                    ""
+                    29-01-2027
+                -
+                    30-01-2027
     2028:
         -
             path: ""
