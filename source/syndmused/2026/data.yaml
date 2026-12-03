@@ -125,3 +125,29 @@
         Piletid: <a href="https://fienta.com/et/avakontsert-sarjast-sajaga-edasi" target="_blank" rel="noopener">Fientas</a> ja kohapeal.
 
         <a href="/assets/event_imgs/2026/parnu-a4.png" data-lightbox="parnu-a4.png"><img src="/assets/event_imgs/2026/parnu-a4.png" style="width:480px"></a>
+-
+    path: /syndmused/2026/EP-advendikontsert
+    pealkiri: Advendikontsert (Eesti Panga kammerkoor ja Tallinna Jaani kiriku meeskoor)
+    asukoht: 10. detsembril 2026 kell 19.00 EELK Mustamäe Maarja Magdaleena kirikus (Kiili 9, Tallinn)
+    sisu: |
+        Esinevad Eesti Panga kammerkoor ja Tallinna Jaani kiriku meeskoor, dirigent Peeter Perens.
+
+        Kontsert on tasuta!
+
+-
+    path: /syndmused/2026/VHK-joulukontsert
+    pealkiri: VHK kogukonnakoori ja VHK mudilaskoori jõulukontsert "Vaikuse ja valguse vahel"
+    asukoht: 12. detsembril 2026 kell 17.00 Peeteli kirikus (Tallinn)
+    sisu: |
+        Laulavad VHK kogukonnakoor ja VHK mudilaskoor, dirigendid Ayaka Ueda, Imbi Laas ja Miguel Silva.
+
+        Kontsert on tasuta!
+
+-
+    path: /syndmused/2026/PJK-joulukontsert
+    pealkiri: Õhtul pimedal ja nõnda valgel (Püha Johannese Kooli kogukonnakoor ja Eesti Noorte Segakoor)
+    asukoht: 19. detsembril 2026 kell 15.00 Püha Johannese koolis (Kivimäe 25, Tallinn)
+    sisu: |
+        Püha Johannese kooli kogukonnakoori ja Eesti Noorte Segakoori esituses kuuleb pühalikku jõuluajamuusikat ning koorimuusikaklassikat. Esitusele tuleb Ernesaks, Tormis, Mattiisen, Vinter, Mägi ja teised.
+
+        Kontsert on tasuta!
