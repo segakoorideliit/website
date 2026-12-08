@@ -4,5 +4,24 @@ block peasisu
 
     p !{ self.md(self.liikmemaks) }
 
+    table.liikmemaksud
+        thead
+            tr
+                th(rowspan="2") Lauljate arv
+                th(colspan="2") Kehtiv (2026)
+                th(colspan="2") Ettepanek 2027 **
+            tr
+                th Täishind
+                th Soodushind *
+                th Täishind
+                th Soodushind *
+        tbody
+            each r in self.maarad
+                tr
+                    td= r.lauljad
+                    td= r.taishind_2026 + ' €'
+                    td= r.soodushind_2026 + ' €'
+                    td= r.taishind_2027 + ' €'
+                    td= r.soodushind_2027 + ' €'
 
-    
+    p !{ self.md(self.markus) }

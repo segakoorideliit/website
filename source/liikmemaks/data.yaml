@@ -1,4 +1,3 @@
-
 path: /liikmemaks
 title: Liikmemaksu määrad
 
@@ -13,6 +12,54 @@ liikmemaks: |
 
       Liikmemaksu määrad:
 
-      <img src="/assets/img/liikmemaksud_2021_2022.png">
+maarad:
+    - lauljad: 'kuni 19'
+      taishind_2026: 90
+      soodushind_2026: 50
+      taishind_2027: 105
+      soodushind_2027: 60
+    - lauljad: '20–29'
+      taishind_2026: 170
+      soodushind_2026: 100
+      taishind_2027: 200
+      soodushind_2027: 120
+    - lauljad: '30–39'
+      taishind_2026: 250
+      soodushind_2026: 150
+      taishind_2027: 295
+      soodushind_2027: 175
+    - lauljad: '40–49'
+      taishind_2026: 330
+      soodushind_2026: 195
+      taishind_2027: 390
+      soodushind_2027: 230
+    - lauljad: '50–59'
+      taishind_2026: 410
+      soodushind_2026: 245
+      taishind_2027: 485
+      soodushind_2027: 290
+    - lauljad: '60–69'
+      taishind_2026: 490
+      soodushind_2026: 290
+      taishind_2027: 580
+      soodushind_2027: 345
+    - lauljad: '70–79'
+      taishind_2026: 570
+      soodushind_2026: 340
+      taishind_2027: 675
+      soodushind_2027: 405
+    - lauljad: '80–89'
+      taishind_2026: 650
+      soodushind_2026: 390
+      taishind_2027: 770
+      soodushind_2027: 460
+    - lauljad: '90–99'
+      taishind_2026: 730
+      soodushind_2026: 435
+      taishind_2027: 865
+      soodushind_2027: 515
 
+markus: |
       \* soodushind kehtib kollektiividele, mille koosseisust vähemalt 50% moodustavad õpilased, üliõpilased ja/ või pensionärid.
+
+      \*\* 2027. aasta määrad on ettepanek. Liikmemaksu suuruse kinnitab volikogu.
