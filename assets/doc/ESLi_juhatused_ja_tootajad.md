@@ -173,7 +173,7 @@
 | Tegevjuht               | Mariell Aren | 2017–2024 |
 | Tegevjuht               | Kaire Siiner | 2024–...  |
 | Raamatupidaja           | Marje Saar   | 2006–...  |
-| Kodulehe haldaja        | Aivo Toots   | 2011–...  |
+| Kodulehe haldaja        | Aivo Toots   | 2011–2026 |
 
 ---
 
