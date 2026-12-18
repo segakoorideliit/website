@@ -17,9 +17,3 @@ kontakt:
     arvenumber:
         label: Account number
         sisu: EE592200001120198684
-    haldaja:
-        label: This site is administered by
-        nimi: Aivo Toots
-        email: aivotoots@gmail.com
-    
-
