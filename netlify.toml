@@ -295,6 +295,66 @@
   force = true
 
 [[redirects]]
+  from = "/fotod/2011/vanemuise_ja_tnk_advent2011"
+  to = "https://fotod.segakoorideliit.ee/2011-12-03-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2013/advent_tallinn"
+  to = "https://fotod.segakoorideliit.ee/2013-12-07-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2013/advent_tartu"
+  to = "https://fotod.segakoorideliit.ee/2013-12-14-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2014/esl20"
+  to = "https://fotod.segakoorideliit.ee/2014-10-18-esl20.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2014/mh150_tallinn"
+  to = "https://fotod.segakoorideliit.ee/2014-02-16-mh150.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2014/mh150_tartu"
+  to = "https://fotod.segakoorideliit.ee/2014-02-09-mh150.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2016/advent-tallinn"
+  to = "https://fotod.segakoorideliit.ee/2016-12-03-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2016/advent-tartu"
+  to = "https://fotod.segakoorideliit.ee/2016-12-10-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2021/advent-kuressaare"
+  to = "https://fotod.segakoorideliit.ee/2021-12-11-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fotod/2021/advent-tallinn"
+  to = "https://fotod.segakoorideliit.ee/2021-12-04-advent.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/fotod"
   to = "https://fotod.segakoorideliit.ee/"
   status = 301
