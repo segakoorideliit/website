@@ -33,7 +33,7 @@ menyy:
             url: /tuljak/
         -
             tekst: Fotod
-            url: /fotod/
+            url: https://fotod.segakoorideliit.ee/
         -
             tekst: Viited
             url: /viited/
